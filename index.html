@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+
+
+    <link rel="stylesheet" href="style.css">
+    
+
+    <title>Portfolio</title>
+
+</head>
+
+<body>
+    
+    <nav>
+        <div class="left">
+            <a href="/">Dagatan Ireneo/<span>Portfolio</span></a>
+        </div>
+
+        <div class="right-wrapper">
+
+            <div class="menu-btn" id="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <div class="right" id="nav-links">
+
+                <a href="#home">
+                    <i class="fa-solid fa-home"></i>
+                    <span>Home</span>
+                </a>
+
+                <a href="#about">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About</span>
+                </a>
+
+                <a href="#skills">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Skills</span>
+                </a>
+
+                <a href="#contact">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Contact</span>
+                </a>
+
+                <a href="#projects">
+                    <i class="fa-solid fa-diagram-project"></i>
+                    <span>Projects</span>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="theme-menu">
+
+            <button onclick="changeBg('white')"></button>
+
+            <button onclick="changeBg('#06e2d7')"></button>
+
+            <button onclick="changeBg('rgb(238, 172, 97)')"></button>
+
+            <button onclick="changeBg('rgb(139, 55, 97)')"></button>
+
+        </div>
+    </nav>
+
+    
+
+    <main>
+        
+        <!--Section 1: Home-->
+        <section class="home-section" id="home">
+            <div class="text">
+                <h2>HI, I'm <span>Dags</span>👋</h2>
+                <p>Hello, my name is Ireneo A. Dagatan Jr. I live in Zone-4 Taboc 
+                Opol Missamis Oriental. I graduated my Elementary at 
+                Opol Central School. M. Vacalares Corner 
+                S. Salva Street, Poblacion, Opol, Misamis Oriental. and I graduated my Secondary at 
+                Opol National Secondary Technical School.
+                Zone 1, Taboc, Opol, Misamis Oriental. I am a College Student at
+                Opol Community College. and I am a BSIT 2nd Year Student.</p>
+
+
+                <div class="link">
+                    <a href="http://youtube.com" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-youtube"></i>
+                        <span>Youtube</span>
+                    </a>
+
+                    <a href="http://google.com" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-google"></i>
+                        <span>Google</span>
+                    </a>
+
+                    <a href="mailto:ireneodagatan27@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+            <div class="headshot">
+                <img src="Photos/Profile1.jpg" alt="ireneo" width="300" height="300">
+            </div>
+        </section>
+
+
+        <!--Section 2: About-->
+        <section id="about" class="about-section">
+            <h2>About</h2>
+
+            <div class="group">
+                <div class="person-details">
+                    <img src="Photos/Profile2.jpg" width="200" height="200">
+                    <p>Dagatan Ireneo</p>
+                    
+                </div>
+                <div class="text">
+                    "Hello, I'm Ireneo A. Dagatan Jr, I enjoy watching action films, 
+                    such as those about br crime, war, and science fiction.I really enjoy 
+                    watching anime films, and my personal favorite is Boruto: Naruto Next 
+                    Generations and Kanike-ken are my favorites. I also adore riding 
+                    motorcycles and travel to a location where I may relax and de-stress."
+                
+                </div>
+
+            </div>
+
+             <div class="more-btn">
+                <a href="#moreabout">
+                    <span>More About</span>
+                </a>
+            </div>
+
+            
+        </section>
+
+        <!--Section 3: Skills-->
+        <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="text">
+               I create modern, responsive, and user-friendly website designs 
+               that provide a seamless experience across all devices. 
+               I also design creative and impactful visuals that help bring your ideas to life. 
+               From logos and branding to social media graphics and marketing materials, 
+               I focus on delivering designs that are both visually striking and 
+               aligned with your brand identity. I provide ongoing website 
+               maintenance to ensure your site stays secure, up-to-date, 
+               and running smoothly.
+            </div>
+
+            <div class="cells">
+                <div class="cell">
+                    <img src="Photos/html.jpg" alt="html logo" width="30" height="30">
+                    <span>HTML</span>
+                </div>
+
+                <div class="cell">
+                    <img src="Photos/css-logo.png" alt="css logo" width="30" height="30">
+                    <span>CSS</span>
+                </div>
+
+                <div class="cell">
+                    <img src="Photos/javascript.png" alt="javascript logo" width="30" height="30">
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="cell">
+                    <img src="Photos/node-js.png" alt="node logo" width="30" height="30">
+                    <span>Node.js</span>
+                </div>
+
+                <div class="cell">
+                    <img src="Photos/react-logo.webp" alt="react logo" width="20" height="20">
+                    <span>React.js</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!--Section 4: Contact-->
+        <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+
+            <div class="group">
+                <div class="cnt">
+                    <h4>📞:</h4>
+                    <p>
+                        <p>TM <br>093623445896</p>
+                        <p>TNT <br>09-96228609</p>
+                    </p>
+
+                    <h4>📩:</h4>
+                    <p class="email"> 
+                        ireneodagatan27@gmail.com <br>
+                        occ.dagatan.ireneojr@gmail.com
+                    </p>
+                    
+                    <div class="social">
+                        <a href="http://facebook.com" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-facebook"></i>
+                        <span>Ireneo Dagatan</span> </a>
+
+                        <br>
+                        <br>
+                    
+                        <a href="http://tiktok.com" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-tiktok"></i>
+                        <span>Junix Aba</span> </a>
+                    </div>
+
+                </div>
+
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="03c132d9-2c37-44db-ac63-1b376aa83108">
+                    <label for="fullname">Fullname:</label>
+                    <input type="text" name="fullname" required>
+
+                    <label for="age">Age:</label>
+                    <input type="number" name="age" required>
+
+                    <label for="phone">Phone no:</label>
+                    <input type="number" name="phone" required>
+
+                    <label for="address">Address:</label>
+                    <input type="text" name="address" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" cols="20" rows="5"></textarea>
+
+                    <button type="submit" class="send">Send Message</button>
+
+                    <button type="delete" class="clear">Clear</button>
+
+                </form>
+            </div>
+        </section>
+
+        <!--Section 5: More About-->
+        <section class="details" id="moreabout">
+            <div>
+                <h2>More About</h2>
+                <p> I love exploring new places, learning new skills, and spending time <br>
+                   improving myself. I also enjoy outdoor adventures and meeting new people.
+                </p>
+                
+                <div class="det-img">
+                    <div class="foot">
+                        <div class="item">
+                            <img src="Photos/matikas.jpg" alt="Matikas">
+                            <p>Matikas Family</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="Photos/Drrm.jpg" alt="DRRM">
+                            <p>assist DRRM during <br>NORMIN Enduro Racing</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="Photos/Charlie.jpg" alt="Charlie">
+                            <p>Charlie Company Orientation</p>
+                        </div>
+                   </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!--Section 5: Projects-->
+        <section class="projects" id="projects">
+            <div>
+                <h2>Projects</h2>
+
+                <div class="project-container">
+
+                    <div class="project-card">
+                        <img src="Photos/Portfolio Website.jpg" alt="Project 1">
+                        <div class="project-info">
+                           <h3>Project 1</h3>
+                           <h4>Portfolio Website</h4>
+                           <p>A personal portfolio website built using HTML, CSS, and JavaScript.</p>
+                           <div class="tags">
+                               <span>HTML</span>
+                               <span>CSS</span>
+                               <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="Photos/login.png" alt="Project 2">
+                        <div class="project-info">
+                            <h3>Project 2</h3>
+                            <h4>Login System</h4>
+                            <p>A simple login and registration system with validation.</p>
+                            <div class="tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="Photos/To-do-list.jpg" alt="Project 3">
+                        <div class="project-info">
+                            <h3>Project 3</h3>
+                            <h4>To-Do List App</h4>
+                            <p>A task manager app to organize daily activities.</p>
+                            <div class="tags">
+                               <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p class="footer-text">© 2026 <span>Ireneo A. Dagatan Jr</span> .주니ックス. 2026 ©</p>
+        </footer>
+
+    </main> 
+
+
+
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const navLinks = document.getElementById("nav-links");
+
+        menuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active"); });
+
+        function changeBg(color) {
+            document.body.style.background = color;
+        }
+    </script>
+
+</body>
+</html>
